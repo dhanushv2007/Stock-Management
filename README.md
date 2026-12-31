@@ -1,16 +1,19 @@
-# React + Vite
+# Shop Stock Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A full-stack inventory management web application built with **React (Vite)**, **Firebase** (Firestore, Authentication, App Check, Hosting), and **Google Gemini** via the Firebase AI Logic SDK.
 
-Currently, two official plugins are available:
+## Features
+- **Shopkeeper Authentication:** Protected dashboard using Firebase Email/Password sign-in.
+- **Real-Time Inventory Sync:** Add, update (`+`/`-`), and delete products synced live with Cloud Firestore.
+- **Summary Dashboard & Filtering:** Live cards for Total Products, Low Stock Alerts, and Total Inventory Value (`₹`), plus real-time search by name, category, or supplier and a low-stock filter.
+- **AI Inventory Assistant:** Powered by `gemini-3.5-flash-lite` to analyze live stock data, flag low-stock items, and suggest restocking actions.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- **Frontend:** React, Vite, CSS
+- **Backend & Database:** Firebase Firestore, Firebase Authentication, Firebase App Check, Firebase Hosting
+- **AI:** Firebase AI Logic SDK (`gemini-3.5-flash-lite`)
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Run Locally
+```bash
+npm install
+npm run dev
